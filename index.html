@@ -1,18 +1,16 @@
-
+<!DOCTYPE html>
+<html lang="en">
 
 <head>
-  <!-- Defines character encoding for proper text display -->
+  <!-- Character encoding -->
   <meta charset="UTF-8">
 
-  <!-- Title shown in browser tab and used for SEO -->
+  <!-- Browser tab title -->
   <title>Klingbeil DNA Replication Laboratory</title>
 
-  <!-- Description used by search engines -->
+  <!-- Search engine description -->
   <meta name="description" content="Research on Trypanosoma brucei DNA replication and kDNA network biology.">
 
- 
-
-  <!-- CSS styling for page layout and colors -->
   <style>
     /* General page styling */
     body {
@@ -21,22 +19,49 @@
       font-family: Arial, sans-serif;
     }
 
-    /* Masthead styling to clearly define the top section of the page */
+    /* Header section */
     .masthead {
       background-color: black;
       color: beige;
-      padding: 20px;
       text-align: center;
+      padding: 20px;
     }
 
-    /* Main content area styling */
+    /* Header image */
+    .masthead img {
+      width: 100%;
+      height: 260px;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* Main content */
     .content {
       background-color: beige;
       padding: 20px;
       margin: 20px;
     }
 
-    /* Footer styling to visually separate it from the main content */
+    /* Research images */
+    .research-images {
+      text-align: center;
+      padding: 20px;
+    }
+
+    .research-images img {
+      width: 250px;
+      height: 260px;
+      object-fit: cover;
+      margin: 10px;
+    }
+
+    /* Image caption */
+    .image-blurb {
+      text-align: center;
+      padding: 10px 20px;
+    }
+
+    /* Footer */
     .site-footer {
       background-color: beige;
       color: black;
@@ -44,7 +69,6 @@
       text-align: center;
     }
 
-    /* Footer link color for readability and contrast */
     .site-footer a {
       color: black;
     }
@@ -53,56 +77,31 @@
 
 <body>
 
-  <!-- Masthead section containing lab title and research focus -->
+  <!-- Header -->
   <header class="masthead">
     <h1>Klingbeil DNA Replication Laboratory</h1>
     <p>Exploring Trypanosoma brucei replication biology</p>
+
+    <img src="images/tBruceiBlood.jpg" alt="Trypanosoma brucei in a blood sample">
   </header>
-  <!DOCTYPE html>
-<html>
-<head>
-    <title>My Website</title>
 
-    <style>
-        /* CSS goes here */
-        .masthead {
-            width: 100%;
-            height: 260px;
-        }
-
-        .lab-image { 
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-        }
-    </style>
-
-</head>
-
-<body>
-  <header class="masthead">
-    <img class="lab-image" src="tBruceiBlood.jpg" alt="Trypanosoma brucei">
-  </header>
-</body>
-
-
-  <!-- Main content section of the webpage -->
+  <!-- Main content -->
   <main class="content">
 
-    <!-- About section describing the lab’s research topic -->
     <section class="about">
       <h2>About</h2>
 
-      <!-- Paragraph explaining biological significance -->
       <p>
-        <a href="https://en.wikipedia.org/wiki/Trypanosoma_brucei">Trypanosoma brucei</a>
+        <a href="https://en.wikipedia.org/wiki/Trypanosoma_brucei">
+          Trypanosoma brucei
+        </a>
         survival requires the kDNA network, therefore understanding the replication
         and repair mechanisms of this unusual DNA structure is an important aspect
         of trypanosome biology.
       </p>
 
-      <!-- List highlighting key features of kDNA replication -->
       <h3>Key Features of kDNA Replication</h3>
+
       <ul>
         <li>Interlocked minicircle and maxicircle network</li>
         <li>Topoisomerase II–mediated release and reattachment</li>
@@ -113,20 +112,29 @@
 
   </main>
 
-  <!-- Images related to the organism and DNA replication -->
-  <img class="lab-image" src="tBrucei.jpg" alt="Trypanosoma brucei" style="width:250px;height:260px;">
-  <img class="lab-image" src="maxicircle.jpg" alt="Maxicircle replication intermediates" style="width:250px;height:260px;">
+  <!-- Research images -->
+  <section class="research-images">
 
-<!-- Image caption/explanatory blurb -->
-<p class="image-blurb">
-  <strong>Figure:</strong> Left, <em>Trypanosoma brucei</em>, the causative agent of African trypanosomiasis.
-  Right, a schematic of maxicircle replication intermediates highlighting the structural complexity
-  of the kinetoplast DNA (kDNA) network.
-</p>
+    <img src="images/tBrucei.jpg" alt="Trypanosoma brucei">
 
-  <!-- Footer section with citation and external resource -->
+    <img src="images/maxicircle.jpg" alt="Maxicircle replication intermediates">
+
+  </section>
+
+  <!-- Image caption -->
+  <p class="image-blurb">
+    <strong>Figure:</strong> Left, <em>Trypanosoma brucei</em>, the causative
+    agent of African trypanosomiasis. Right, a schematic of maxicircle
+    replication intermediates highlighting the structural complexity
+    of the kinetoplast DNA (kDNA) network.
+  </p>
+
+  <!-- Footer -->
   <footer class="site-footer">
-    <p>2025 Klingbeil Lab • <a href="https://pubmed.ncbi.nlm.nih.gov/15357213/">Learn More</a></p>
+    <p>
+      2025 Klingbeil Lab •
+      <a href="https://pubmed.ncbi.nlm.nih.gov/15357213/">Learn More</a>
+    </p>
   </footer>
 
 </body>
