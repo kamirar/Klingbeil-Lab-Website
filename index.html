@@ -35,7 +35,36 @@
       object-fit: cover;
       display: block;
     }
+    /* Navbar */
+    body {
+      margin: 0;
+      font-family: "Saira", sans-serif;
+    }
 
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: black;
+      color:antiquewhite;
+      padding: 15px 30px;
+    }
+    .nav-links{
+      list-style: none;
+      display: flex;
+      gap: 25px;
+      margin: 0;
+      padding: 0;
+    }
+    .nav-links a{
+      color:antiquewhite;
+      text-decoration: none;
+    }
+    .nav-links a:hover {
+      color:red;
+      text-decoration: underline;
+    }
+    
     /* Main content */
     .content {
       background-color: beige;
@@ -77,14 +106,6 @@
 </head>
 
 <body>
-  <nav class="navbar">
-    <div class="logo">LOGOHERE</div>
-      <ul class="nav-links"
-        <li><a href="#">Research</a></li>
-        <li><a href="#">Publications</a></li>
-        <li><a href="#">Members</a></li>
-        <li><a href="#">Contact</a></li>
-  </nav>
   <!-- Header -->
   <header class="masthead">
     <h1>Klingbeil DNA Replication Laboratory</h1>
@@ -92,7 +113,14 @@
 
     <img src="images/tBruceiBlood.jpg" alt="Trypanosoma brucei moving through bloodstream">
   </header>
-
+<nav class="navbar">
+    <div class="logo">LOGOHERE</div>
+      <ul class="nav-links"
+        <li><a href="#">Research</a></li>
+        <li><a href="#">Publications</a></li>
+        <li><a href="#">Members</a></li>
+        <li><a href="#">Contact</a></li>
+  </nav>
   <!-- Main content -->
   <main class="content">
 
